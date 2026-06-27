@@ -1,0 +1,50 @@
+{
+  "domains": {
+    "MEAD": {
+      "display_name": "MEAD (In-Domain)",
+      "ground_truth": "/media/duckhoan/DATA/CVLab/ctif/data/process/MEAD/test/videos"
+    },
+    "HDTF": {
+      "display_name": "HDTF (Out-Domain)",
+      "ground_truth": "/media/duckhoan/DATA/CVLab/ctif/data/process/HDTF/test/videos"
+    }
+  },
+  "models": [
+    {"name": "Ours", "display_name": "Ours", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/lmk_65_echo_motion_2750/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/lmk_65_echo_motion_2750/HDTF"}},
+    {"name": "Echomimic", "display_name": "EchoMimic", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/echomimic_output_video/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/echomimic_output_video/HDTF"}},
+    {"name": "AniPortrait", "display_name": "AniPortrait", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/aniportrait_s2_ouput/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/aniportrait_s2_ouput/HDTF"}},
+    {"name": "V-Express", "display_name": "V-Express", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/Vespress/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/Vespress/HDTF"}},
+    {"name": "Hallo", "display_name": "Hallo", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/hallo_output_video/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/hallo_output_video/HDTF"}},
+    {"name": "MEMO", "display_name": "MEMO", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/memo_output_video/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/memo_output_video/HDTF"}},
+    {"name": "diff2lip", "display_name": "Diff2Lip", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/diff2lip_output/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/diff2lip_output/HDTF"}},
+    {"name": "latentsync", "display_name": "LatentSync", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/latentsync_output/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/latentsync_output/HDTF"}},
+    {"name": "talklip", "display_name": "TalkLip", "roots": {"MEAD": "/media/duckhoan/DATA/CVLab/talklip_output/MEAD", "HDTF": "/media/duckhoan/DATA/CVLab/talklip_output/HDTF"}}
+  ],
+  "ours_model": "Ours",
+  "selected_samples": {
+    "MEAD": "W014_front_happy_level_3_026_part1.mp4",
+    "HDTF": "LisaBluntRochester_part3.mp4"
+  },
+  "selected_timestamps": {
+    "MEAD": [1.0066666666666666, 1.36, 2.5966666666666667, 3.6566666666666663, 4.01],
+    "HDTF": [1.36, 2.42, 2.9499999999999997, 3.48, 3.833333333333333]
+  },
+  "full_face_models": ["Ours", "Echomimic", "AniPortrait", "V-Express", "Hallo", "MEMO"],
+  "cropped_face_models": ["latentsync", "diff2lip", "talklip"],
+  "visualization_order": [
+    "Ours", "AniPortrait", "V-Express", "Hallo", "MEMO",
+    "Echomimic", "latentsync", "diff2lip", "talklip"
+  ],
+  "candidate_limit": 30,
+  "candidate_timestamps": 9,
+  "dense_timestamps": 25,
+  "frames_per_domain": 5,
+  "cell_size": 170,
+  "label_width": 175,
+  "title_height": 55,
+  "divider_width": 4,
+  "title_font_size": 24,
+  "label_font_size": 19,
+  "small_font_size": 15,
+  "output_dpi": 300
+}
